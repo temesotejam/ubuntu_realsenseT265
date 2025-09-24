@@ -1,0 +1,3 @@
+gcc t265_pose.c -o t265_pose $(pkg-config --cflags --libs realsense2)
+
+./t265_pose

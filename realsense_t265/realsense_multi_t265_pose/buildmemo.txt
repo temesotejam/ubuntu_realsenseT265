@@ -1,0 +1,3 @@
+gcc -02 -wall multi_t265_pose.c -lrealsense2 -o multi_t265_pose
+
+./multi_t265_pose
